@@ -13,7 +13,7 @@ jobs:
   docker:
     runs-on: ubuntu-latest
     environment: DOCKERHUB_USERNAME
-    
+
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
